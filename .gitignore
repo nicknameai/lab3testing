@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.env
+assets/
+artifacts/
+downloads/
+*.tmp
+
+# Project documentation and requirement files
+*.[mM][dD]
+requirements*.txt
+/Лабораторные_работы_автотестирование_10вариантов.docx
+
+# Temporary files and backup copies used to prepare reports
+/reports/.report_work/
+/reports/.backup/
